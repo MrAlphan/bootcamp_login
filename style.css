@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    text-decoration: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+.site-footer{
+    background-color: #fff;
+    padding: 40px 0;
+}
+.footer-subscribe{
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.subscribe-text{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    color: #666;
+    font-style: italic;
+}
+.subscribe-title{
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+.subscribe-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.subscribe-form input[type="email"]{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+.subscribe-form button{
+    padding: 10px 15px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.subscribe-form button:hover{
+    background-color: #555;
+}
+.footer-main{
+    padding: 40px 0;
+    background-color: #f4f4f4;
+    border-top: 1px solid #eee;
+    text-align: center;
+    color: #666;
+    font-size: 0.9em;
+}
+.footer-main h2{
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.container.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+.footer-grid section{
+    margin-bottom: 20px;
+}
+.footer-brand .brand-name{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.footer-brand p{
+    font-size: 0.9em;
+    color: #666;
+    line-height: 1.4;
+}
+.brand-name::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: #333;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+.brand-name{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    padding: 5px 0;
+}
+.brand-slogan{
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 10px;
+}
+.brand-slogan::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: #666;
+    margin: 10px auto 0;
+    border-radius: 1px;
+}
+.social-list{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.social-list li{
+    margin: 0 5px;
+    padding: 5px 0;
+}
+.social-list a{
+    color: #666;
+    font-size: 1.2em;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    transition: color 0.3s;
+    &:hover{
+        color: #333;
+    }
+}
+.social-list li{
+    margin: 0 5px;
+    padding: 5px 0;
+}
+.social-list a{
+    color: #666;
+    font-size: 1.2em;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    transition: color 0.3s;
+    &:hover{
+        color: #333;
+    }
+}
+.social-list
